@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone='no'?>
+<!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+<service-group>
+  <name>AirPrint Server - Brother HL-1210W</name>
+  <service>
+    <type>_ipp._tcp</type>
+    <port>631</port>
+    <txt-record>txtvers=1</txt-record>
+    <txt-record>qtotal=1</txt-record>
+    <txt-record>rp=printers/Brother-HL-1210W</txt-record>
+    <txt-record>ty=Brother HL-1210W</txt-record>
+    <txt-record>pdl=application/postscript,image/urf</txt-record>
+    <txt-record>URF=W8,SRGB24,CP255</txt-record>
+  </service>
+</service-group>

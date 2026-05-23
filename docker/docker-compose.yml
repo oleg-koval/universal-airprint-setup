@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  airprint:
+    build: .
+    container_name: airprint-server
+    ports:
+      - "631:631"
+    restart: always
+    hostname: airprint-nas
+    networks:
+      - default
+    # Uncomment for host network access (Avahi discovery across network)
+    # network_mode: "host"
+
+networks:
+  default:
+    driver: bridge

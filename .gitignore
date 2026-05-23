@@ -1,0 +1,11 @@
+*.log
+*.tmp
+.DS_Store
+.env
+.env.local
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.gstack/
