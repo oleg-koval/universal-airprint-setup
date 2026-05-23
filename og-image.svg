@@ -1,0 +1,69 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="accent1" cx="80%" cy="-20%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="accent2" cx="-10%" cy="120%">
+      <stop offset="0%" style="stop-color:#0ea5e9;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#0ea5e9;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+
+  <!-- Accent blobs -->
+  <circle cx="1250" cy="-50" r="250" fill="url(#accent1)"/>
+  <circle cx="-100" cy="730" r="350" fill="url(#accent2)"/>
+
+  <!-- Badge -->
+  <rect x="60" y="70" width="280" height="40" rx="4" fill="rgba(59, 130, 246, 0.2)" stroke="rgba(59, 130, 246, 0.5)" stroke-width="1"/>
+  <text x="80" y="97" font-family="system-ui, -apple-system" font-size="13" font-weight="600" fill="#60a5fa" letter-spacing="0.05em">
+    TECHNICAL GUIDE
+  </text>
+
+  <!-- Main title -->
+  <text x="60" y="170" font-family="system-ui, -apple-system" font-size="56" font-weight="700" fill="#f1f5f9" letter-spacing="-0.02em" line-height="1.2">
+    AirPrint on Any
+  </text>
+  <text x="60" y="240" font-family="system-ui, -apple-system" font-size="56" font-weight="700" fill="#f1f5f9" letter-spacing="-0.02em">
+    Linux NAS: Universal Setup
+  </text>
+
+  <!-- Subtitle -->
+  <text x="60" y="290" font-family="system-ui, -apple-system" font-size="20" fill="#cbd5e1" line-height="1.5">
+    Print from iOS &amp; macOS to any printer via Linux.
+  </text>
+  <text x="60" y="320" font-family="system-ui, -apple-system" font-size="20" fill="#cbd5e1" line-height="1.5">
+    Synology, Raspberry Pi, Ubuntu, Docker.
+  </text>
+
+  <!-- Meta information -->
+  <g id="meta">
+    <!-- Networking icon + text -->
+    <text x="60" y="380" font-family="system-ui, -apple-system" font-size="16" fill="#94a3b8">
+      📡 Networking
+    </text>
+
+    <!-- Printer icon + text -->
+    <text x="280" y="380" font-family="system-ui, -apple-system" font-size="16" fill="#94a3b8">
+      🖨️  Printing
+    </text>
+
+    <!-- Linux icon + text -->
+    <text x="480" y="380" font-family="system-ui, -apple-system" font-size="16" fill="#94a3b8">
+      🐧 Linux
+    </text>
+
+    <!-- Time icon + text -->
+    <text x="650" y="380" font-family="system-ui, -apple-system" font-size="16" fill="#94a3b8">
+      ⏱️  5 min setup
+    </text>
+  </g>
+</svg>

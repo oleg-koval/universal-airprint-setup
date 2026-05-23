@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AirPrint on Any Linux NAS: The Universal Setup</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            width: 1200px;
+            height: 630px;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            color: #f1f5f9;
+        }
+        .container {
+            width: 100%;
+            height: 100%;
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+        .accent {
+            position: absolute;
+            opacity: 0.1;
+        }
+        .accent-1 {
+            top: -50px;
+            right: -50px;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, #3b82f6, transparent);
+            border-radius: 50%;
+        }
+        .accent-2 {
+            bottom: -100px;
+            left: -100px;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, #0ea5e9, transparent);
+            border-radius: 50%;
+        }
+        .content {
+            position: relative;
+            z-index: 10;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(59, 130, 246, 0.2);
+            border: 1px solid rgba(59, 130, 246, 0.5);
+            color: #60a5fa;
+            padding: 6px 14px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            width: fit-content;
+            letter-spacing: 0.05em;
+        }
+        h1 {
+            font-size: 56px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+        }
+        .subtitle {
+            font-size: 20px;
+            color: #cbd5e1;
+            margin-bottom: 32px;
+            line-height: 1.5;
+        }
+        .meta {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .icon {
+            width: 20px;
+            height: 20px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="accent accent-1"></div>
+    <div class="accent accent-2"></div>
+
+    <div class="container">
+        <div class="content">
+            <div class="badge">TECHNICAL GUIDE</div>
+            <h1>AirPrint on Any Linux NAS:<br>The Universal Setup</h1>
+            <div class="subtitle">
+                Print from iOS and macOS to any network printer via Linux. Synology, Raspberry Pi, Ubuntu, Docker.
+            </div>
+            <div class="meta">
+                <div class="meta-item">
+                    <span class="icon">📡</span>
+                    <span>Networking</span>
+                </div>
+                <div class="meta-item">
+                    <span class="icon">🖨️</span>
+                    <span>Printing</span>
+                </div>
+                <div class="meta-item">
+                    <span class="icon">🐧</span>
+                    <span>Linux</span>
+                </div>
+                <div class="meta-item">
+                    <span class="icon">⏱️</span>
+                    <span>5 min setup</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
