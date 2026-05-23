@@ -1,6 +1,8 @@
-# AirPrint on Any Linux NAS
+# Universal AirPrint Setup
 
-Universal AirPrint setup for Synology, Raspberry Pi, Ubuntu, Docker, or any Linux server. Print from iOS and macOS to any network printer.
+> Print from iOS and macOS to any network printer via your Linux NAS or server.
+
+Universal AirPrint setup for **Synology DSM 7**, **Raspberry Pi**, **Ubuntu**, **Docker**, or any Linux server. CUPS + Avahi makes any network printer discoverable to Apple devices instantly.
 
 ## Quick Start
 

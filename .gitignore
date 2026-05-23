@@ -1,11 +1,50 @@
-*.log
-*.tmp
+# System files
 .DS_Store
-.env
-.env.local
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
+*.sublime-project
+*.sublime-workspace
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs and temp
+*.log
+*.tmp
+*.pid
+
+# Build artifacts
+dist/
+build/
+*.o
+*.a
+*.so
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+
+# Gstack/Claude Code
 .gstack/
+.claude/
+
+# Development
+.coverage
+.pytest_cache/
+__pycache__/
+*.pyc
